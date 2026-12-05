@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.snakegame.play",
+      "sha256_cert_fingerprints": [
+        "55:00:F1:69:56:14:8A:F8:2C:BC:61:3E:D1:82:D2:D6:FA:69:1F:A3:77:79:57:5F:E9:18:EB:46:F8:A0:37:4B",
+        "CF:3E:25:6C:2F:C7:53:62:47:CF:9E:B9:A7:6C:3A:A7:01:D4:50:BA:3F:2A:05:1C:F5:B3:A5:75:70:EF:DD:F5"
+      ]
+    }
+  }
+]
